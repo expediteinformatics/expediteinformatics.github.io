@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "vendor": "Expedite Informatics Private Limited",
+  "canonical_url": "https://expediteinformatics.com",
+  "tools": [
+    {
+      "name": "run_solution_finder",
+      "description": "Interactive 3-stage architecture wizard matching 16 engineering practices across 11 industries with scoped deliverables and timeline bands.",
+      "url": "https://expediteinformatics.com/solution-finder.html",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "service": {
+            "type": "string",
+            "description": "Primary engineering practice slug"
+          },
+          "industry": {
+            "type": "string",
+            "description": "Target industry vertical slug"
+          },
+          "region": {
+            "type": "string",
+            "enum": [
+              "IN",
+              "US",
+              "GB",
+              "EU",
+              "SG",
+              "GCC"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "estimate_finops_savings",
+      "description": "Compute Cloud FinOps savings and workload transition estimates across AWS, Azure, and GCP.",
+      "url": "https://expediteinformatics.com/tools/finops-cost-savings-calculator.html",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "monthly_spend_usd": {
+            "type": "number",
+            "description": "Current monthly infrastructure spend in USD"
+          },
+          "workloads_count": {
+            "type": "integer",
+            "description": "Total active microservices or VMs"
+          },
+          "primary_cloud": {
+            "type": "string",
+            "enum": [
+              "AWS",
+              "Azure",
+              "GCP",
+              "Hybrid"
+            ]
+          }
+        },
+        "required": [
+          "monthly_spend_usd",
+          "primary_cloud"
+        ]
+      }
+    },
+    {
+      "name": "estimate_enterprise_quote",
+      "description": "Generate non-binding milestone pricing and squad estimates across all service practices and SRE tiers.",
+      "url": "https://expediteinformatics.com/tools/enterprise-quote-builder.html",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "service": {
+            "type": "string",
+            "description": "Practice slug"
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "INR",
+              "USD",
+              "EUR",
+              "GBP"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "estimate_workload_migration",
+      "description": "Model Strangler Fig / CDC migration horizons, squad allocation, and rollback safety across cloud workloads.",
+      "url": "https://expediteinformatics.com/tools/workload-migration-estimator.html",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workload_count": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    {
+      "name": "assess_security_compliance_risk",
+      "description": "Score architecture SPOF exposure across ISO 27001, SOC 2 Type II, CERT-In, DPDP, HIPAA, and EU DORA controls.",
+      "url": "https://expediteinformatics.com/tools/business-anxiety-diagnostic.html",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "industry": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "book_architecture_starter_sprint",
+      "description": "10-Day Architecture, FinOps & Security Health Audit (10 Business Days (2 Weeks), \u20b91,45,000 / $1,750).",
+      "url": "https://expediteinformatics.com/contact.html#starter-audit",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "currency": {
+            "type": "string",
+            "enum": [
+              "INR",
+              "USD",
+              "EUR",
+              "GBP"
+            ]
+          },
+          "audit_scope": {
+            "type": "string",
+            "description": "Cloud, Security, FinOps, or Migration readiness"
+          }
+        }
+      }
+    },
+    {
+      "name": "generate_mutual_nda_pack",
+      "description": "Generate client-side Mutual NDA and Enterprise Statutory Vendor Profile (CIN, DUNS, GSTIN, IEC, Export LUT).",
+      "url": "https://expediteinformatics.com/company-profile.html#procurement-readiness",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "counterparty_legal_name": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}
