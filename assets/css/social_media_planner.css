@@ -1,0 +1,447 @@
+/* ==========================================================================
+   Expedite Informatics - 365-Day Social Media Architecture Planner & Visual Studio
+   Dedicated Component Stylesheet (Isolated, Responsive & Zero Inline Styles)
+   ========================================================================== */
+
+.planner-studio-container {
+  width: 100%;
+}
+
+.planner-search-control {
+  background: var(--bg-canvas);
+  color: var(--text-heading);
+  border: 1px solid var(--border-grid);
+  border-radius: var(--radius-subtle);
+  padding: 0.75rem 1rem;
+  width: 100%;
+  font-size: 0.92rem;
+  box-sizing: border-box;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.planner-search-control:focus {
+  border-color: var(--accent-purple);
+  box-shadow: 0 0 0 3px var(--accent-purple-glow);
+}
+
+.planner-pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.planner-filter-pill {
+  background: var(--bg-canvas);
+  color: var(--text-muted);
+  border: 1px solid var(--border-grid);
+  border-radius: var(--radius-pill);
+  padding: 0.4rem 0.75rem;
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.planner-filter-pill:hover {
+  border-color: var(--accent-purple);
+  color: var(--text-heading);
+  background: var(--bg-surface-elevated);
+}
+
+.planner-filter-pill.is-active {
+  background: var(--accent-purple);
+  border-color: var(--accent-purple);
+  color: #ffffff !important;
+  box-shadow: 0 2px 8px var(--accent-purple-glow);
+}
+
+/* Master Studio 2-Column Responsive Layout */
+.planner-studio-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 1.75rem;
+  align-items: start;
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 1024px) {
+  .planner-studio-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+.planner-textarea {
+  background: var(--bg-canvas);
+  color: var(--text-heading);
+  border: 1px solid var(--border-grid);
+  border-radius: var(--radius-subtle);
+  padding: 0.9rem 1.1rem;
+  width: 100%;
+  font-size: 0.92rem;
+  font-family: var(--font-mono);
+  line-height: 1.6;
+  resize: vertical;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.planner-textarea:focus {
+  border-color: var(--accent-purple);
+  box-shadow: 0 0 0 3px var(--accent-purple-glow);
+}
+
+/* Clipboard Multi-Action Button Grid */
+.planner-action-btn-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.planner-action-btn-grid .col-span-full {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+  .planner-action-btn-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Direct Social Share Intent Links */
+.planner-share-btn {
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--radius-subtle);
+  border: 1px solid var(--border-grid);
+  color: var(--text-heading);
+  background: var(--bg-canvas);
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.planner-share-btn.share-whatsapp:hover {
+  background: #25d366;
+  border-color: #25d366;
+  color: #ffffff;
+}
+
+.planner-share-btn.share-x:hover {
+  background: #000000;
+  border-color: #38bdf8;
+  color: #38bdf8;
+}
+
+[data-theme="dark"] .planner-share-btn.share-x:hover {
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+.planner-share-btn.share-linkedin:hover {
+  background: #0a66c2;
+  border-color: #0a66c2;
+  color: #ffffff;
+}
+
+/* 365-Day Dashboard Cards Grid */
+.planner-day-scroller {
+  max-height: 420px;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.65rem;
+  padding: 0.75rem;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-grid);
+  border-radius: var(--radius-card);
+}
+
+.planner-scroller-item {
+  padding: 0.75rem 0.85rem;
+  border-radius: var(--radius-subtle);
+  border: 1px solid var(--border-grid);
+  background: var(--bg-surface);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 85px;
+  gap: 0.35rem;
+}
+
+.planner-scroller-item:hover {
+  border-color: var(--accent-purple);
+  background: var(--bg-surface-elevated);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.planner-scroller-item.is-active {
+  border-color: var(--accent-purple);
+  border-left: 4px solid var(--accent-purple);
+  background: var(--bg-surface-elevated);
+  box-shadow: 0 0 0 1px var(--accent-purple);
+}
+
+/* Sticky Graphic Studio Panel */
+@media (min-width: 1025px) {
+  .sticky-studio {
+    position: sticky;
+    top: calc(var(--header-height) + 1.25rem);
+  }
+}
+
+/* Template Layout Selector */
+.planner-template-toggle-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+}
+
+@media (max-width: 520px) {
+  .planner-template-toggle-group {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.planner-template-pill {
+  background: var(--bg-canvas);
+  color: var(--text-heading);
+  border: 1px solid var(--border-grid);
+  border-radius: var(--radius-subtle);
+  padding: 0.45rem 0.35rem;
+  font-size: 0.72rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+  line-height: 1.25;
+}
+
+.planner-template-pill:hover {
+  border-color: var(--accent-cyan);
+  background: var(--bg-surface-elevated);
+}
+
+.planner-template-pill.is-active {
+  border-color: var(--accent-cyan);
+  background: rgba(2, 132, 199, 0.14);
+  color: var(--accent-cyan);
+  box-shadow: 0 0 0 1.5px var(--accent-cyan);
+}
+
+[data-theme="dark"] .planner-template-pill.is-active {
+  background: rgba(56, 189, 248, 0.2);
+  color: #7dd3fc;
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 1.5px #38bdf8;
+}
+
+/* Aspect Ratio Selector */
+.planner-ratio-toggle-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.planner-ratio-pill {
+  background: var(--bg-canvas);
+  color: var(--text-heading);
+  border: 1px solid var(--border-grid);
+  border-radius: var(--radius-subtle);
+  padding: 0.55rem 0.45rem;
+  font-size: 0.76rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+  line-height: 1.3;
+}
+
+.planner-ratio-pill:hover {
+  border-color: var(--accent-purple);
+  background: var(--bg-surface-elevated);
+}
+
+.planner-ratio-pill.is-active {
+  border-color: var(--accent-purple);
+  background: rgba(109, 40, 217, 0.12);
+  color: var(--accent-purple);
+  box-shadow: 0 0 0 2px var(--accent-purple);
+}
+
+[data-theme="dark"] .planner-ratio-pill.is-active {
+  background: rgba(139, 92, 246, 0.2);
+  color: #c4b5fd;
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 2px #8b5cf6;
+}
+
+/* Background Color Themes: Exactly 2 rows of 5 swatches */
+.planner-theme-swatches {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.45rem;
+}
+
+@media (max-width: 600px) {
+  .planner-theme-swatches {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.theme-swatch {
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-grid);
+  border-radius: var(--radius-subtle);
+  padding: 0.5rem 0.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 0;
+}
+
+.theme-swatch:hover {
+  border-color: var(--accent-purple);
+  background: var(--bg-surface-elevated);
+}
+
+.theme-swatch.is-active {
+  border-color: var(--accent-purple);
+  box-shadow: 0 0 0 2px var(--accent-purple);
+}
+
+.swatch-color {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: block;
+}
+
+.swatch-sapphire {
+  background: linear-gradient(135deg, #e0f2fe 0%, #0284c7 100%);
+}
+
+.swatch-nordic {
+  background: linear-gradient(135deg, #f1f5f9 0%, #0ea5e9 100%);
+}
+
+.swatch-purple {
+  background: linear-gradient(135deg, #ede9fe 0%, #7c3aed 100%);
+}
+
+.swatch-emerald {
+  background: linear-gradient(135deg, #d1fae5 0%, #059669 100%);
+}
+
+.swatch-amber {
+  background: linear-gradient(135deg, #fef3c7 0%, #d97706 100%);
+}
+
+.swatch-coral {
+  background: linear-gradient(135deg, #ffe4e6 0%, #e11d48 100%);
+}
+
+.swatch-orchid {
+  background: linear-gradient(135deg, #fae8ff 0%, #c026d3 100%);
+}
+
+.swatch-cobalt {
+  background: linear-gradient(135deg, #dbeafe 0%, #1d4ed8 100%);
+}
+
+.swatch-forest {
+  background: linear-gradient(135deg, #dcfce7 0%, #16a34a 100%);
+}
+
+.swatch-peach {
+  background: linear-gradient(135deg, #ffedd5 0%, #ea580c 100%);
+}
+
+.swatch-label {
+  font-size: 0.65rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+/* Scaled Canvas Preview Box */
+.planner-canvas-preview-box {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-grid);
+  border-radius: var(--radius-card);
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 480px;
+  max-height: 640px;
+  overflow: hidden;
+}
+
+.planner-canvas {
+  max-width: 100%;
+  max-height: 600px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.14);
+  border-radius: 10px;
+  border: 1px solid var(--border-grid);
+}
+
+/* Graphic Export & Copy Action Buttons Grid (Copy Image, Download PNG, Download SVG) */
+.planner-graphic-btn-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.65rem;
+}
+
+@media (max-width: 600px) {
+  .planner-graphic-btn-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Notification Toast */
+.planner-toast {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: var(--bg-surface-elevated);
+  color: var(--text-heading);
+  border: 1px solid var(--accent-purple);
+  border-left: 4px solid var(--accent-purple);
+  box-shadow: 0 8px 30px var(--accent-purple-glow);
+  padding: 0.85rem 1.35rem;
+  border-radius: var(--radius-card);
+  font-weight: 700;
+  z-index: 9999;
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.planner-toast.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

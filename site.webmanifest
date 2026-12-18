@@ -1,0 +1,17 @@
+{
+  "name": "Expedite Informatics Private Limited",
+  "short_name": "Expedite Informatics",
+  "description": "Deterministic Cloud Architecture, FinOps & Zero-Trust Cybersecurity",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "/assets/svg/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

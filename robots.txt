@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+Disallow: /tools/social-media-planner.html
+
+# AI Search, Answer Engine & Generative Discovery Crawlers
+User-agent: GPTBot
+Allow: /
+Disallow: /tools/social-media-planner.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /tools/social-media-planner.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /tools/social-media-planner.html
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /tools/social-media-planner.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /tools/social-media-planner.html
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /tools/social-media-planner.html
+
+# Sitemaps and LLM Discovery Indices
+Sitemap: https://expediteinformatics.com/sitemap.xml
+# LLM Context Index: https://expediteinformatics.com/llms.txt
+# LLM Comprehensive Reference: https://expediteinformatics.com/llms-full.txt
